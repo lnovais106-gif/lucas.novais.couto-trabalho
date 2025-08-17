@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOBRE MIM</title>
+</head>
+<body>
+    <H1>"DADOS PESSOAIS"</H1>
+</body>
+</html>
+<!-- INÍCIO DO CSS -->
+    <style>
+        /* Estilos gerais para o corpo da página */
+        body {
+            font-family: Arial, sans-serif; 
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4; 
+            color: #333; 
+        }
+
+        /* Estilo do cabeçalho fixo */
+        header {
+            background-color: #333; 
+            color: white; 
+            padding: 1rem 0;
+            position: fixed; 
+            width: 100%;
+            top: 0;
+            text-align: center;
+        }
+
+        /* Estilo da lista de navegação (menu) */
+        nav ul {
+            list-style: none; 
+            padding: 0;
+            margin: 0;
+        }
+
+        nav ul li {
+            display: inline; 
+            margin: 0 15px; 
+        }
+
+        /* Estilo dos links do menu */
+        nav a {
+            color: white;
+            text-decoration: none; 
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+        
+        /* Efeito ao passar o mouse sobre o link */
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* Estilo do container principal */
+        .container {
+            max-width: 900px;
+            margin: 0 auto; 
+            padding: 80px 20px 20px 20px;
+        }
+
+        /* Estilo padrão para todas as seções */
+        section {
+            background-color: white;
+            margin-bottom: 20px; 
+            padding: 20px;
+            border-radius: 8px; 
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1); 
+        }
+
+        /* Estilo dos títulos das seções */
+        h2 {
+            color: #0056b3;
+            border-bottom: 2px solid #f4f4f4; 
+            padding-bottom: 10px;
+        }
+        
+        /* Estilo para o formulário contato */
+        .form-group {
+            margin-bottom: 15px; 
+        }
+        
+        .form-group label {
+            display: block; 
+            margin-bottom: 5px;
+        }
+    
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        
+        .form-group button {
+            background-color: #0056b3;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer; 
+            font-size: 1rem;
+        }
+
+        /* Estilo do rodapé */
+        footer {
+            text-align: center;
+            padding: 20px;
+            margin: 20px;
+            background-color: #333;
+            color: white;
+        }
+
+    </style>
+    <!-- FIM DO CSS -->
+</head>
+<body>
+
+    <!-- Cabeçalho com o menu de navegação -->
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#sobre-mim">Sobre Mim</a></li>
+                <li><a href="#formacao">Formação</a></li>
+                <li><a href="#portfolio">Portfólio</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Container principal que agrupa todo o conteúdo -->
+    <div class="container">
+
+        <!-- Seção Sobre Mim -->
+        <section id="sobre-mim">
+            <h2>Sobre Mim</h2>
+            <p>
+                Olá! Meu nome é Lucas Novais couto. Sou um estudante tecnologia e estou sempre buscando aprender coisas novas. Meus hobbies incluem lutas e musculaçao.
+            </p>
+        </section>
+
+        <!-- Seção Formação -->
+        <section id="formacao">
+            <h2>Formação</h2>
+            <p>
+                Atualmente estou cursando Tecnologias em Ciencias de Dados na UNINTER.
+            </p>
+           
+        </section>
+
+        <!-- Seção Portfólio -->
+        <section id="portfolio">
+            <h2>Portfólio</h2>
+            <p>
+                Abaixo estão alguns projetos que desenvolvi:
+            </p>
+            <ul>
+                <li><a href="trabalho.html">SITE TECNOLOGIA</a></li>
+                <li><a href="formulario.html">FORMULARIO</a></li>
+                <li><a href="javascript.html">JAVASCRIPT</a></li>
+            </ul>
+        </section>
+
+        <!-- Seção Contato -->
+        <section id="contato">
+            <h2>Contato</h2>
+            <p>
+                <!-- Texto introdutório para o formulário. -->
+                Tem alguma pergunta ou quer entrar em contato? Preencha o formulário abaixo.
+            </p>
+            
+            <!-- Formulário de Contato Apenas visual como solicitado -->
+            <form>
+                <div class="form-group">
+                    <label for="nome">Nome:</label>
+                    <input type="text" id="nome" name="nome">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email">
+                </div>
+                <div class="form-group">
+                    <label for="mensagem">Mensagem:</label>
+                    <textarea id="mensagem" name="mensagem" rows="5"></textarea>
+                </div>
+                <div class="form-group">
+                    <button type="button">Enviar</button>
+                </div>
+            </form>
+        </section>
+
+    </div>
+
+    <!-- Rodapé da página -->
+    <footer>
+        <p> 2025 Lucas Novais Couto. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>
